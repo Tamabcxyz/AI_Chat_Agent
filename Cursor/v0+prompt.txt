@@ -1,0 +1,7 @@
+build a nextjs landing page for a saas application which is called "Dandi Github Analyzer". The application gets insights like summary, stars, cool facts, latest important pull requests and versions updates on open source github repositories.
+
+The landing page should have a Sign Up / Login button and a pricing with a free tier
+
+Use shadcn
+
+Make the entire application more friendly and responsive

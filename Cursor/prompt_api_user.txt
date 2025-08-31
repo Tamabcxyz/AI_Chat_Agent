@@ -1,0 +1,9 @@
+I want to:
+1. Move all the CRUD in @apikeyOperations.js functionality to be under a REST endpoint which can only be invoked from an authenticated user.
+make sure to implement also [id] endpoint.
+2. All operations should work only for specific user_id. You can get the user id from retriving the email from JWT and searching for its corresponding
+user in the supabase DB.
+3. Remember to use @supabaseClient.js for supabase intraction
+
+
+Use @nextjs @CRUB
